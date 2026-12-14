@@ -27,7 +27,6 @@ window.onload = function() {
     daysSince("2026-05-19", "Started-Talking");
     daysSince("2026-11-28", "Started-Dating");
     daysSince("2026-11-30", "OurFirstKiss");
-    daysSince("2026-12-11", "FirstTimeGettingTheFreakOn");
     daysSince("2026-12-11", "Made-It-Pubic");
     daysSince("2026-12-12", "Made-Website");
 };
